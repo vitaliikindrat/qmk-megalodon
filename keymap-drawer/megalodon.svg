@@ -1,0 +1,416 @@
+<svg width="508" height="992" viewBox="0 0 508 992" class="keymap" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>/* inherit to force styles through use tags */
+svg path {
+    fill: inherit;
+}
+
+/* font and background color specifications */
+svg.keymap {
+    font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace;
+    font-size: 14px;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    fill: #24292e;
+}
+
+/* default key styling */
+rect.key {
+    fill: #f6f8fa;
+}
+
+rect.key, rect.combo {
+    stroke: #c9cccf;
+    stroke-width: 1;
+}
+
+/* default key side styling, only used is draw_key_sides is set */
+rect.side {
+    filter: brightness(90%);
+}
+
+/* color accent for combo boxes */
+rect.combo, rect.combo-separate {
+    fill: #cdf;
+}
+
+/* color accent for held keys */
+rect.held, rect.combo.held {
+    fill: #fdd;
+}
+
+/* color accent for ghost (optional) keys */
+rect.ghost, rect.combo.ghost {
+    stroke-dasharray: 4, 4;
+    stroke-width: 2;
+}
+
+text {
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+/* styling for layer labels */
+text.label {
+    font-weight: bold;
+    text-anchor: start;
+    stroke: white;
+    stroke-width: 4;
+    paint-order: stroke;
+}
+
+/* styling for optional footer */
+text.footer {
+    text-anchor: end;
+    dominant-baseline: auto;
+    stroke: white;
+    stroke-width: 4;
+    paint-order: stroke;
+}
+
+/* styling for combo tap, and key non-tap label text */
+text.combo, text.hold, text.shifted, text.left, text.right, text.tl, text.tr, text.bl, text.br {
+    font-size: 11px;
+}
+
+text.hold, text.bl, text.br {
+    text-anchor: middle;
+    dominant-baseline: auto;
+}
+
+text.shifted, text.tl, text.tr {
+    text-anchor: middle;
+    dominant-baseline: hanging;
+}
+
+text.left, text.tl, text.bl {
+    text-anchor: start;
+}
+
+text.right, text.tr, text.br {
+    text-anchor: end;
+}
+
+text.layer-activator {
+    text-decoration: underline;
+}
+
+/* styling for hold/shifted label text in combo box */
+text.combo.hold, text.combo.shifted, text.combo.left, text.combo.right {
+    font-size: 8px;
+}
+
+/* lighter symbol for transparent keys */
+text.trans {
+    fill: #7b7e81;
+}
+
+/* styling for combo dendrons */
+path.combo {
+    stroke-width: 1;
+    stroke: gray;
+    fill: none;
+}
+
+/* Start Tabler Icons Cleanup */
+/* cannot use height/width with glyphs */
+.icon-tabler > path {
+    fill: inherit;
+    stroke: inherit;
+    stroke-width: 2;
+}
+/* hide tabler's default box */
+.icon-tabler > path[stroke="none"][fill="none"] {
+    visibility: hidden;
+}
+/* End Tabler Icons Cleanup */
+
+rect.knob { rx: 30px; ry: 30px; }
+rect.osu { fill: #ff66aa; }
+rect.boot { fill: #e5484d; }
+@media (prefers-color-scheme: dark) { rect.osu { fill: #b83a78; } rect.boot { fill: #a02c30; } }
+</style>
+<g transform="translate(30, 0)" class="layer-HYPR">
+<text x="0" y="28" class="label" id="HYPR">HYPR:</text>
+<g transform="translate(0, 56)">
+<g transform="translate(32, 32)" class="key keypos-0">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">prev</text>
+<text x="0" y="-28" class="key shifted">track</text>
+</g>
+<g transform="translate(96, 32)" class="key keypos-1">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">play</text>
+<text x="0" y="-28" class="key shifted">pause</text>
+</g>
+<g transform="translate(160, 32)" class="key keypos-2">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">next</text>
+<text x="0" y="-28" class="key shifted">track</text>
+</g>
+<g transform="translate(224, 32)" class="key keypos-3">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">mic</text>
+<text x="0" y="-28" class="key shifted">mute</text>
+</g>
+<g transform="translate(336, 32)" class="key knob keypos-4">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="0" class="key knob tap">
+<tspan x="0" dy="-0.6em">next</tspan><tspan x="0" dy="1.2em">win</tspan>
+</text>
+<text x="0" y="28" class="key knob hold">hold FN</text>
+<text x="0" y="-28" class="key knob shifted"><tspan style="font-size: 70%">‹ resize ›</tspan></text>
+</g>
+<g transform="translate(32, 96)" class="key keypos-5">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">close</text>
+<text x="0" y="-28" class="key shifted">Super Q</text>
+</g>
+<g transform="translate(96, 96)" class="key keypos-6">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">max</text>
+<text x="0" y="-28" class="key shifted">Super F</text>
+</g>
+<g transform="translate(160, 96)" class="key keypos-7">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 88%">overview</tspan></text>
+<text x="0" y="-28" class="key shifted">Super W</text>
+</g>
+<g transform="translate(224, 96)" class="key keypos-8">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">shot</text>
+<text x="0" y="-28" class="key shifted"><tspan style="font-size: 88%">Super ⇧S</tspan></text>
+</g>
+<g transform="translate(416, 32)" class="key knob keypos-9">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="0" class="key knob tap">osu!</text>
+<text x="0" y="-28" class="key knob shifted">‹ ws ›</text>
+</g>
+<g transform="translate(32, 160)" class="key keypos-10">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">term</text>
+<text x="0" y="-28" class="key shifted">Super ⏎</text>
+</g>
+<g transform="translate(96, 160)" class="key keypos-11">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">web</text>
+<text x="0" y="-28" class="key shifted">Super B</text>
+</g>
+<g transform="translate(160, 160)" class="key keypos-12">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">files</text>
+<text x="0" y="-28" class="key shifted">Super E</text>
+</g>
+<g transform="translate(224, 160)" class="key keypos-13">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">mixer</text>
+<text x="0" y="-28" class="key shifted"><tspan style="font-size: 88%">Super ⇧M</tspan></text>
+</g>
+<g transform="translate(376, 192)" class="key knob keypos-14">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="0" class="key knob tap">mute</text>
+<text x="0" y="-28" class="key knob shifted">− vol +</text>
+</g>
+<g transform="translate(32, 224)" class="key keypos-15">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws1</text>
+<text x="0" y="-28" class="key shifted">Super 1</text>
+</g>
+<g transform="translate(96, 224)" class="key keypos-16">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws2</text>
+<text x="0" y="-28" class="key shifted">Super 2</text>
+</g>
+<g transform="translate(160, 224)" class="key keypos-17">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws3</text>
+<text x="0" y="-28" class="key shifted">Super 3</text>
+</g>
+<g transform="translate(224, 224)" class="key keypos-18">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws4</text>
+<text x="0" y="-28" class="key shifted">Super 4</text>
+</g>
+</g>
+</g>
+<g transform="translate(30, 312)" class="layer-OSU">
+<text x="0" y="28" class="label" id="OSU">OSU:</text>
+<g transform="translate(0, 56)">
+<g transform="translate(32, 32)" class="key keypos-0">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">Tab</text>
+<text x="0" y="-28" class="key shifted">scores</text>
+</g>
+<g transform="translate(96, 32)" class="key keypos-1">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">Space</text>
+<text x="0" y="-28" class="key shifted">skip</text>
+</g>
+<g transform="translate(160, 32)" class="key keypos-2">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">F1</text>
+<text x="0" y="-28" class="key shifted">mods</text>
+</g>
+<g transform="translate(224, 32)" class="key keypos-3">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">F2</text>
+<text x="0" y="-28" class="key shifted">random</text>
+</g>
+<g transform="translate(336, 32)" class="key knob keypos-4">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="-28" class="key knob shifted"><tspan style="font-size: 88%">− offs +</tspan></text>
+</g>
+<g transform="translate(32, 96)" class="key keypos-5">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">Esc</text>
+<text x="0" y="-28" class="key shifted">back</text>
+</g>
+<g transform="translate(96, 96)" class="key keypos-6">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">`</text>
+<text x="0" y="-28" class="key shifted">retry</text>
+</g>
+<g transform="translate(160, 96)" class="key keypos-7">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">↑</text>
+</g>
+<g transform="translate(224, 96)" class="key keypos-8">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">Enter</text>
+</g>
+<g transform="translate(416, 32)" class="key knob keypos-9">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="0" class="key knob tap">exit</text>
+<text x="0" y="28" class="key knob hold"><tspan style="font-size: 88%">hold ½ s</tspan></text>
+<text x="0" y="-28" class="key knob shifted"><tspan style="font-size: 88%">↑ scrl ↓</tspan></text>
+</g>
+<g transform="translate(32, 160)" class="key ghost keypos-10">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key ghost"/>
+</g>
+<g transform="translate(96, 160)" class="key keypos-11">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">←</text>
+</g>
+<g transform="translate(160, 160)" class="key keypos-12">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">↓</text>
+</g>
+<g transform="translate(224, 160)" class="key keypos-13">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">→</text>
+</g>
+<g transform="translate(376, 192)" class="key knob keypos-14">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="0" class="key knob tap">mute</text>
+<text x="0" y="-28" class="key knob shifted">− vol +</text>
+</g>
+<g transform="translate(32, 224)" class="key osu keypos-15">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key osu"/>
+<text x="0" y="0" class="key osu tap">Z</text>
+</g>
+<g transform="translate(96, 224)" class="key osu keypos-16">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key osu"/>
+<text x="0" y="0" class="key osu tap">X</text>
+</g>
+<g transform="translate(160, 224)" class="key ghost keypos-17">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key ghost"/>
+</g>
+<g transform="translate(224, 224)" class="key ghost keypos-18">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key ghost"/>
+</g>
+</g>
+</g>
+<g transform="translate(30, 624)" class="layer-FN">
+<text x="0" y="28" class="label" id="FN">FN:</text>
+<g transform="translate(0, 56)">
+<g transform="translate(32, 32)" class="key boot keypos-0">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key boot"/>
+<text x="0" y="0" class="key boot tap">BOOT</text>
+</g>
+<g transform="translate(96, 32)" class="key ghost keypos-1">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key ghost"/>
+</g>
+<g transform="translate(160, 32)" class="key ghost keypos-2">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key ghost"/>
+</g>
+<g transform="translate(224, 32)" class="key ghost keypos-3">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key ghost"/>
+</g>
+<g transform="translate(336, 32)" class="key knob held keypos-4">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob held"/>
+<a href="#FN">
+<text x="0" y="0" class="key knob held tap layer-activator">FN</text>
+</a><text x="0" y="-28" class="key knob held shifted"><tspan style="font-size: 70%">− vol 1% +</tspan></text>
+</g>
+<g transform="translate(32, 96)" class="key keypos-5">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">fullscr</text>
+<text x="0" y="-28" class="key shifted"><tspan style="font-size: 88%">Super ⇧F</tspan></text>
+</g>
+<g transform="translate(96, 96)" class="key keypos-6">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">float</text>
+<text x="0" y="-28" class="key shifted">Super V</text>
+</g>
+<g transform="translate(160, 96)" class="key keypos-7">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">zen</text>
+<text x="0" y="-28" class="key shifted">Super S</text>
+</g>
+<g transform="translate(224, 96)" class="key keypos-8">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">cheats</text>
+<text x="0" y="-28" class="key shifted">Super /</text>
+</g>
+<g transform="translate(416, 32)" class="key knob keypos-9">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="-28" class="key knob shifted"><tspan style="font-size: 88%">‹ move ›</tspan></text>
+</g>
+<g transform="translate(32, 160)" class="key keypos-10">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">helix</text>
+<text x="0" y="-28" class="key shifted">Super U</text>
+</g>
+<g transform="translate(96, 160)" class="key keypos-11">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">tools</text>
+<text x="0" y="-28" class="key shifted">Super T</text>
+</g>
+<g transform="translate(160, 160)" class="key keypos-12">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">notifs</text>
+<text x="0" y="-28" class="key shifted">Super N</text>
+</g>
+<g transform="translate(224, 160)" class="key keypos-13">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">clipbd</text>
+<text x="0" y="-28" class="key shifted"><tspan style="font-size: 88%">Super ⇧V</tspan></text>
+</g>
+<g transform="translate(376, 192)" class="key knob keypos-14">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key knob"/>
+<text x="0" y="0" class="key knob tap">leds</text>
+<text x="0" y="28" class="key knob hold"><tspan style="font-size: 88%">on / off</tspan></text>
+<text x="0" y="-28" class="key knob shifted">− dim +</text>
+</g>
+<g transform="translate(32, 224)" class="key keypos-15">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws5</text>
+<text x="0" y="-28" class="key shifted">Super 5</text>
+</g>
+<g transform="translate(96, 224)" class="key keypos-16">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws6</text>
+<text x="0" y="-28" class="key shifted">Super 6</text>
+</g>
+<g transform="translate(160, 224)" class="key keypos-17">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws7</text>
+<text x="0" y="-28" class="key shifted">Super 7</text>
+</g>
+<g transform="translate(224, 224)" class="key keypos-18">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key"/>
+<text x="0" y="0" class="key tap">ws8</text>
+<text x="0" y="-28" class="key shifted">Super 8</text>
+</g>
+</g>
+</g>
+<text x="478.0" y="964.0" class="footer">Knobs: top = turn, middle = press</text></svg>

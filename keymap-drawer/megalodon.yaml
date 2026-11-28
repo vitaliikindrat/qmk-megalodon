@@ -1,0 +1,74 @@
+# Drawn with keymap-drawer (see README).
+# Hand-written to mirror keyboards/doio/kb16/keymaps/vitalii/keymap.c — update both.
+# Round keys are the knobs: top line = turn, middle = press, bottom = hold.
+layout: {qmk_info_json: keymap-drawer/kb16.info.json}
+layers:
+  HYPR:
+    - {t: prev, s: track}
+    - {t: play, s: pause}
+    - {t: next, s: track}
+    - {t: mic, s: mute}
+    - {type: knob, t: next win, h: hold FN, s: ‹ resize ›}
+    - {t: close, s: Super Q}
+    - {t: max, s: Super F}
+    - {t: overview, s: Super W}
+    - {t: shot, s: Super ⇧S}
+    - {type: knob, t: osu!, s: ‹ ws ›}
+    - {t: term, s: Super ⏎}
+    - {t: web, s: Super B}
+    - {t: files, s: Super E}
+    - {t: mixer, s: Super ⇧M}
+    - {type: knob, t: mute, s: − vol +}
+    - {t: ws1, s: Super 1}
+    - {t: ws2, s: Super 2}
+    - {t: ws3, s: Super 3}
+    - {t: ws4, s: Super 4}
+  OSU:
+    - {t: Tab, s: scores}
+    - {t: Space, s: skip}
+    - {t: F1, s: mods}
+    - {t: F2, s: random}
+    - {type: knob, t: '', s: − offs +}
+    - {t: Esc, s: back}
+    - {t: '`', s: retry}
+    - ↑
+    - {t: Enter}
+    - {type: knob, t: exit, h: hold ½ s, s: ↑ scrl ↓}
+    - {type: ghost, t: ''}
+    - ←
+    - ↓
+    - →
+    - {type: knob, t: mute, s: − vol +}
+    - {t: Z, type: osu}
+    - {t: X, type: osu}
+    - {type: ghost, t: ''}
+    - {type: ghost, t: ''}
+  FN:
+    - {t: BOOT, type: boot}
+    - {type: ghost, t: ''}
+    - {type: ghost, t: ''}
+    - {type: ghost, t: ''}
+    - {type: knob held, t: FN, s: − vol 1% +}
+    - {t: fullscr, s: Super ⇧F}
+    - {t: float, s: Super V}
+    - {t: zen, s: Super S}
+    - {t: cheats, s: Super /}
+    - {type: knob, t: '', s: ‹ move ›}
+    - {t: helix, s: Super U}
+    - {t: tools, s: Super T}
+    - {t: notifs, s: Super N}
+    - {t: clipbd, s: Super ⇧V}
+    - {type: knob, t: leds, h: on / off, s: − dim +}
+    - {t: ws5, s: Super 5}
+    - {t: ws6, s: Super 6}
+    - {t: ws7, s: Super 7}
+    - {t: ws8, s: Super 8}
+draw_config:
+  key_w: 72
+  key_h: 64
+  footer_text: "Knobs: top = turn, middle = press"
+  svg_extra_style: |
+    rect.knob { rx: 30px; ry: 30px; }
+    rect.osu { fill: #ff66aa; }
+    rect.boot { fill: #e5484d; }
+    @media (prefers-color-scheme: dark) { rect.osu { fill: #b83a78; } rect.boot { fill: #a02c30; } }

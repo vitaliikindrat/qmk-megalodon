@@ -1,0 +1,6 @@
+*.bin
+*.hex
+*.uf2
+.build/
+# factory firmware read out of the pad: kept locally, not published
+stock-backup/
